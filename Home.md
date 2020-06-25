@@ -1,1 +1,1 @@
-Welcome to the A3CS wiki!!!
+Wiki jest w trakcie tworzenia, zapraszam wkrótce.
