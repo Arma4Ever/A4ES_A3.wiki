@@ -29,6 +29,6 @@ Czy udało zadać obrażenia? _BOOLEAN (true/false)_
 
 ### **Przykład:**
 
-_Zadanie obrażeń od ukłucia o wartości 0.25 w losową część ciała AIkowi o nazwie "bob" _
+_Zadanie obrażeń od ukłucia o wartości 0.25 w losową część ciała AIkowi o nazwie "bob"_
 
 `[bob, 0.25, (selectRandom ["Head","body","hand_l","hand_r","leg_l","leg_r"]), "stab"] call ace_medical_fnc_addDamageToUnit; `
