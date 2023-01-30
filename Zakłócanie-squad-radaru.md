@@ -1,4 +1,4 @@
-[https://github.com/SzwedzikPL/A3CS/blob/master/addons/api/functions/fnc_jamSquadRadar.sqf](https://github.com/SzwedzikPL/A3CS/blob/master/addons/api/functions/fnc_jamSquadRadar.sqf)
+[https://github.com/Arma4Ever/A4ES/blob/master/addons/api/functions/fnc_jamSquadRadar.sqf](https://github.com/Arma4Ever/A4ES/blob/master/addons/api/functions/fnc_jamSquadRadar.sqf)
 
 ### **Lokalność:** 
 
@@ -10,7 +10,7 @@ Zakłóca radar i listę członków drużyny.
 
 ### **Syntax:** 
 
-`[_unit, _jamRadar, _jamMemberlist, _animate, _isGlobal] call a3cs_fnc_jamSquadRadar; `
+`[_unit, _jamRadar, _jamMemberlist, _animate, _isGlobal] call a4es_fnc_jamSquadRadar; `
  
 
 ### **Parametry:**
@@ -41,8 +41,8 @@ Brak
 
 Zakłóca radar i listę członków drużyny wszystkim graczom na serwerze globalnie
 
-`[playableUnits] call A3CS_fnc_jamSquadRadar;`
+`[playableUnits] call a4es_fnc_jamSquadRadar;`
 
 Zakłóca radar i listę członków drużyny lokalnie (np. część initu misji lub triggera)
 
-`[[player], true, true, true, false] call A3CS_fnc_jamSquadRadar;`
+`[[player], true, true, true, false] call a4es_fnc_jamSquadRadar;`
