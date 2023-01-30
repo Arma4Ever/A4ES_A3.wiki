@@ -1,4 +1,4 @@
-[https://github.com/SzwedzikPL/A3CS/blob/master/addons/ui/functions/fnc_toggleScreenshotMode.sqf](https://github.com/SzwedzikPL/A3CS/blob/master/addons/ui/functions/fnc_toggleScreenshotMode.sqf)
+[https://github.com/Arma4Ever/A4ES/blob/master/addons/ui/functions/fnc_toggleScreenshotMode.sqf](https://github.com/Arma4Ever/A4ES/blob/master/addons/ui/functions/fnc_toggleScreenshotMode.sqf)
 ### **Lokalność:** 
 
 _Efekt lokalny_
@@ -9,7 +9,7 @@ Funkcja przełącza tryb fotograficzny (chowanie HUDa).
 
 ### **Syntax:** 
 
-`[_hint] call a3cs_ui_fnc_toggleScreenshotMode; `
+`[_hint] call a4es_ui_fnc_toggleScreenshotMode; `
  
 
 ### **Parametry:**
@@ -24,4 +24,4 @@ Brak
 
 _Brak wyświetlanego hinta przy zmianie trybu_
 
-`[false] call a3cs_ui_fnc_toggleScreenshotMode; `
+`[false] call a4es_ui_fnc_toggleScreenshotMode; `
