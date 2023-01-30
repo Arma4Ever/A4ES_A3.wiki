@@ -1,4 +1,4 @@
-[https://github.com/SzwedzikPL/A3CS/blob/master/addons/common/functions/fnc_getAreaRandomPos.sqf](https://github.com/SzwedzikPL/A3CS/blob/master/addons/common/functions/fnc_getAreaRandomPos.sqf)
+[https://github.com/Arma4Ever/A4ES/blob/master/addons/common/functions/fnc_getAreaRandomPos.sqf](https://github.com/Arma4Ever/A4ES/blob/master/addons/common/functions/fnc_getAreaRandomPos.sqf)
 ### **Lokalność:** 
 
 _Efekt lokalny_
@@ -9,7 +9,7 @@ Funkcja zwraca losową pozycję w obszarze.
 
 ### **Syntax:** 
 
-`[getPos _centrum, _x, _y, _kat, _isRectangle] call a3cs_common_fnc_getAreaRandomPos; `
+`[getPos _centrum, _x, _y, _kat, _isRectangle] call a4es_common_fnc_getAreaRandomPos; `
  
 
 ### **Parametry:**
@@ -34,4 +34,4 @@ Array w formacie:
 
 _Pozycja w promieniu do 200m od gracza_
 
-`[getPos player, 200, 200, 0, false] call a3cs_common_fnc_getAreaRandomPos; `
+`[getPos player, 200, 200, 0, false] call a4es_common_fnc_getAreaRandomPos; `
