@@ -1,4 +1,4 @@
-[https://github.com/SzwedzikPL/A3CS/blob/master/addons/nametags/functions/fnc_getUnitData.sqf](https://github.com/SzwedzikPL/A3CS/blob/master/addons/nametags/functions/fnc_getUnitData.sqf)
+[https://github.com/Arma4Ever/A4ES/blob/master/addons/nametags/functions/fnc_getUnitData.sqf](https://github.com/Arma4Ever/A4ES/blob/master/addons/nametags/functions/fnc_getUnitData.sqf)
 
 ### **Lokalność:** 
 
@@ -10,7 +10,7 @@ Funkcja zwraca nick, stopień oraz kolor grupy jednostki.
 
 ### **Syntax:** 
 
-`[_jednostka, _kolorGrupy] call a3cs_nametags_fnc_getUnitData; `
+`[_jednostka, _kolorGrupy] call a4es_nametags_fnc_getUnitData; `
  
 
 ### **Parametry:**
@@ -27,7 +27,7 @@ Array w formacie:
 
 ### **Przykład:**
 
-`_unitData = [player, false] call a3cs_nametags_fnc_getUnitData;`
+`_unitData = [player, false] call a4es_nametags_fnc_getUnitData;`
 
 `_nick = _unitData #1;`
 
